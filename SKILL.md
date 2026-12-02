@@ -1,6 +1,6 @@
 ---
 name: fivem-script-update-skill
-description: Update FiveM resources on a server to new versions while carrying the server's own settings over onto the new version. Use when the user drops new versions of one or more scripts into a folder and says "update these scripts", "a new version came out", "replace the old script but keep my settings", or points at a downloaded zip of a script they already run. Covers matching new folders to installed resources, a full backup, finding the server's own changes (three-way: old stock, the server's copy, new stock), installing the new version untouched, re-applying the changes in the new version's format (renamed keys, configs moved to data/*.json, editable files, language files), escrowed (FXAP) files, and the final report.
+description: Update FiveM resources on a server to new versions while carrying the server's own settings over onto the new version. Use when the user drops new versions of one or more scripts into a folder and says "update these scripts", "a new version came out", "replace the old script but keep my settings", or points at a downloaded zip of a script they already run. Covers matching new folders to installed resources, a full backup, finding the server's own changes (three-way, from old stock, the server's copy, new stock), installing the new version untouched, re-applying the changes in the new version's format (renamed keys, configs moved to data/*.json, editable files, language files), escrowed (FXAP) files, and the final report.
 ---
 
 # FiveM script update
