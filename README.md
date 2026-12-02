@@ -1,5 +1,7 @@
 # FiveM Script Update Skill
 
+[![skills.sh](https://skills.sh/b/TGIANN/fivem-script-update-skill)](https://skills.sh/TGIANN/fivem-script-update-skill)
+
 An AI agent skill that updates FiveM scripts to a new version **without losing your settings**.
 
 You download the new version of a script, put it in a folder and tell your AI agent to update it. The agent:
@@ -16,9 +18,15 @@ Works with any FiveM resource. Escrowed (encrypted) files are installed as they 
 
 ## Install
 
-### Claude Code
+With [skills](https://skills.sh) (Node.js required), in any terminal:
 
-Clone this repository into your skills folder:
+```bash
+npx skills add TGIANN/fivem-script-update-skill -g
+```
+
+It finds the AI agents on your computer (Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and many more) and installs the skill for each of them. Leave out `-g` to install it only into the folder you are in, for example your server folder. Restart your agent after installing.
+
+### Manual install (Claude Code)
 
 ```bash
 # Linux, macOS, Git Bash
@@ -35,13 +43,9 @@ git clone https://github.com/TGIANN/fivem-script-update-skill "%USERPROFILE%\.cl
 git clone https://github.com/TGIANN/fivem-script-update-skill "$env:USERPROFILE\.claude\skills\fivem-script-update-skill"
 ```
 
-Restart Claude Code after installing.
-
-To share it with a team, clone it into your server project's `.claude/skills/` folder instead.
-
 ### Other AI agents
 
-Any agent that can read and write files on your server (Codex, Cursor, Gemini CLI and others) can use it: give it [`SKILL.md`](SKILL.md) as instructions before you ask for the update.
+Any agent that can read and write files on your server can use it: give it [`SKILL.md`](SKILL.md) as instructions before you ask for the update.
 
 ## Use
 
