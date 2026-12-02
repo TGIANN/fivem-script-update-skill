@@ -26,6 +26,21 @@ npx skills add TGIANN/fivem-script-update-skill -g
 
 It finds the AI agents on your computer (Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and many more) and installs the skill for each of them. Leave out `-g` to install it only into the folder you are in, for example your server folder. Restart your agent after installing.
 
+### Claude Code plugin
+
+In a Claude Code session:
+
+```text
+/plugin install fivem-script-update-skill --marketplace TGIANN/fivem-script-update-skill
+```
+
+On older Claude Code versions, add the marketplace first, then install:
+
+```text
+/plugin marketplace add TGIANN/fivem-script-update-skill
+/plugin install fivem-script-update-skill@tgiann-skills
+```
+
 ### Manual install (Claude Code)
 
 ```bash
