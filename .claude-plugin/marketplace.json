@@ -1,0 +1,12 @@
+{
+  "name": "tgiann-skills",
+  "owner": { "name": "TGIANN" },
+  "description": "TGIANN skills for AI agents",
+  "plugins": [
+    {
+      "name": "fivem-script-update-skill",
+      "source": "./",
+      "description": "Update FiveM scripts to a new version without losing your server's settings"
+    }
+  ]
+}

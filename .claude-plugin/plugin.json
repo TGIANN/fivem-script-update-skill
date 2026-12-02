@@ -1,0 +1,7 @@
+{
+  "name": "fivem-script-update-skill",
+  "description": "Update FiveM scripts to a new version without losing your server's settings",
+  "author": { "name": "TGIANN" },
+  "license": "MIT",
+  "repository": "https://github.com/TGIANN/fivem-script-update-skill"
+}
