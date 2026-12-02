@@ -65,3 +65,7 @@ Any agent that can read and write files on your server (Codex, Cursor, Gemini CL
 ## Documentation
 
 Step-by-step guide: [How to Update Scripts with AI](https://tgiann.gitbook.io/tgiann/main/how-to-update-scripts-with-ai)
+
+## License
+
+MIT. Use, change and share it however you like.
