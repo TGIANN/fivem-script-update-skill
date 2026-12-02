@@ -19,7 +19,7 @@ The user gives a folder with new versions of scripts they already run. For each 
 6. **Carry values exactly.** Coordinates, item names, prices, job names, texts and behavior are copied as they are, never "improved".
 7. **Stay inside the job.** Work only in the drop folder, the matched resource folders and the backup folder. Do not edit `server.cfg`, other resources or the database.
 8. **Do not restart resources, run SQL or commit.** Say which resources need a restart and which SQL must be run; the user does it. Commit only if the user asks.
-9. **Secrets stay with the owner.** Do not copy license keys, database passwords, bot tokens, API keys or webhook URLs into chat output or logs. If a config field holds one, leave it at the new default and list the file and key in the report so the owner puts the value back.
+9. **Secrets stay with the owner.** Never print license keys, database passwords, bot tokens, API keys or webhook URLs in chat output or logs. A file that holds them and that the vendor did not change is restored whole from the backup (a file copy, nothing passes through the chat). Only when such a value would have to be rewritten into a changed file, leave it at the new default and list the file and key in the report so the owner puts the value back.
 10. **The server should be stopped**, or at least the resource stopped, while you rewrite its files. Scripts with an in-game admin panel save `data/*.json` while running and can overwrite your work.
 
 ## 1. Inventory

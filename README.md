@@ -10,7 +10,7 @@ You download the new version of a script, put it in a folder and tell your AI ag
 4. writes your changes back in the new version's format (renamed keys, settings moved to `data/*.json`, changed editable functions),
 5. gives you a report: what was carried over, what was removed, what SQL to run and which resources to restart.
 
-It never restarts your server, runs SQL or touches `server.cfg`; you stay in control of those steps.
+The agent is told not to restart your server, run SQL or touch `server.cfg`; you stay in control of those steps.
 
 Works with any FiveM resource. Escrowed (encrypted) files are installed as they are; only the files the author left open can be carried over.
 
@@ -21,10 +21,21 @@ Works with any FiveM resource. Escrowed (encrypted) files are installed as they 
 Clone this repository into your skills folder:
 
 ```bash
+# Linux, macOS, Git Bash
 git clone https://github.com/TGIANN/fivem-script-update-skill ~/.claude/skills/fivem-script-update-skill
 ```
 
-On Windows the folder is `C:\Users\<you>\.claude\skills\fivem-script-update-skill`. Restart Claude Code after installing.
+```bat
+:: Windows Command Prompt
+git clone https://github.com/TGIANN/fivem-script-update-skill "%USERPROFILE%\.claude\skills\fivem-script-update-skill"
+```
+
+```powershell
+# Windows PowerShell
+git clone https://github.com/TGIANN/fivem-script-update-skill "$env:USERPROFILE\.claude\skills\fivem-script-update-skill"
+```
+
+Restart Claude Code after installing.
 
 To share it with a team, clone it into your server project's `.claude/skills/` folder instead.
 
@@ -43,7 +54,7 @@ Any agent that can read and write files on your server (Codex, Cursor, Gemini CL
    ```
 
 4. Check the list of matched scripts the agent shows you, then let it continue.
-5. Read the report, fill in any secrets it left empty (webhooks, API keys), run the SQL it lists and start your server.
+5. Read the report, fill in any secrets it lists as left empty (webhooks, API keys), run the SQL it lists and start your server.
 
 ## Get better results
 
